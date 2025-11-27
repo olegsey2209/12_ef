@@ -1,0 +1,382 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\Desktop\\eff_wpf\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\validationrules\\datevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\validationrules\\datevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\customstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\customstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\validationrules\\passwordvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\validationrules\\passwordvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\validationrules\\emailvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\validationrules\\emailvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\validationrules\\uniqueloginvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\validationrules\\uniqueloginvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\validationrules\\requiredvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\validationrules\\requiredvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\validationrules\\minlengthvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\validationrules\\minlengthvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\service\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\service\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\eff_wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\eff_wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\service\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\service\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\migrations\\20251126172005_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\migrations\\20251126172005_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|c:\\users\\1\\desktop\\eff_wpf\\eff_wpf\\migrations\\20251126172730_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0F4FE5-302C-4EB9-ADEB-52186831203F}|eff_wpf\\eff_wpf.csproj|solutionrelative:eff_wpf\\migrations\\20251126172730_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "eff_wpf\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "eff_wpf\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T17:57:01.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmailValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\EmailValidationRule.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\ValidationRules\\EmailValidationRule.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\EmailValidationRule.cs",
+              "RelativeToolTip": "eff_wpf\\ValidationRules\\EmailValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:45:45.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PasswordValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\PasswordValidationRule.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\ValidationRules\\PasswordValidationRule.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\PasswordValidationRule.cs",
+              "RelativeToolTip": "eff_wpf\\ValidationRules\\PasswordValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T21:27:52.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DateValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\DateValidationRule.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\ValidationRules\\DateValidationRule.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\DateValidationRule.cs",
+              "RelativeToolTip": "eff_wpf\\ValidationRules\\DateValidationRule.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T21:38:12.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserFormPage.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Pages\\UserFormPage.xaml",
+              "RelativeDocumentMoniker": "eff_wpf\\Pages\\UserFormPage.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Pages\\UserFormPage.xaml",
+              "RelativeToolTip": "eff_wpf\\Pages\\UserFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T18:04:57.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\CustomStyles.xaml",
+              "RelativeDocumentMoniker": "eff_wpf\\CustomStyles.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\CustomStyles.xaml",
+              "RelativeToolTip": "eff_wpf\\CustomStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T17:38:47.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RequiredValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\RequiredValidationRule.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\ValidationRules\\RequiredValidationRule.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\RequiredValidationRule.cs",
+              "RelativeToolTip": "eff_wpf\\ValidationRules\\RequiredValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T21:36:11.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "eff_wpf\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:03:53.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UniqueLoginValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\UniqueLoginValidationRule.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\ValidationRules\\UniqueLoginValidationRule.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\UniqueLoginValidationRule.cs",
+              "RelativeToolTip": "eff_wpf\\ValidationRules\\UniqueLoginValidationRule.cs",
+              "ViewState": "AgIAAAcAAACgMjMzM3MqwBcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T21:30:59.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MinLengthValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\MinLengthValidationRule.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\ValidationRules\\MinLengthValidationRule.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ValidationRules\\MinLengthValidationRule.cs",
+              "RelativeToolTip": "eff_wpf\\ValidationRules\\MinLengthValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T21:37:06.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\ObservableObject.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\ObservableObject.cs",
+              "RelativeToolTip": "eff_wpf\\ObservableObject.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:48:05.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\App.xaml",
+              "RelativeDocumentMoniker": "eff_wpf\\App.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\App.xaml",
+              "RelativeToolTip": "eff_wpf\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T17:37:36.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserFormPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Pages\\UserFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\Pages\\UserFormPage.xaml.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Pages\\UserFormPage.xaml.cs",
+              "RelativeToolTip": "eff_wpf\\Pages\\UserFormPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T18:17:13.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Service\\UsersService.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\Service\\UsersService.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Service\\UsersService.cs",
+              "RelativeToolTip": "eff_wpf\\Service\\UsersService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:33:03.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "eff_wpf.csproj",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\eff_wpf.csproj",
+              "RelativeDocumentMoniker": "eff_wpf\\eff_wpf.csproj",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\eff_wpf.csproj",
+              "RelativeToolTip": "eff_wpf\\eff_wpf.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-26T17:02:32.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BaseDbService.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Service\\BaseDbService.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\Service\\BaseDbService.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Service\\BaseDbService.cs",
+              "RelativeToolTip": "eff_wpf\\Service\\BaseDbService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAawBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:31:51.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251126172730_second.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Migrations\\20251126172730_second.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\Migrations\\20251126172730_second.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Migrations\\20251126172730_second.cs",
+              "RelativeToolTip": "eff_wpf\\Migrations\\20251126172730_second.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:27:30.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\User.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\User.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\User.cs",
+              "RelativeToolTip": "eff_wpf\\User.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:09:29.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\AppDbContext.cs",
+              "RelativeToolTip": "eff_wpf\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAADAZWZmZmYMwA4AAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:02:48.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "eff_wpf\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\MainWindow.xaml",
+              "RelativeToolTip": "eff_wpf\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T16:49:59.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251126172005_InitialDB.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Migrations\\20251126172005_InitialDB.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\Migrations\\20251126172005_InitialDB.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\Migrations\\20251126172005_InitialDB.cs",
+              "RelativeToolTip": "eff_wpf\\Migrations\\20251126172005_InitialDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T17:20:06.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "eff_wpf\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\eff_wpf\\eff_wpf\\MainWindow.xaml.cs",
+              "RelativeToolTip": "eff_wpf\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T16:49:50.72Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
